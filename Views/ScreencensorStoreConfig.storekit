@@ -1,0 +1,83 @@
+{
+  "appPolicies": {
+    "eula": "",
+    "policies": [
+      {
+        "locale": "en_US",
+        "policyText": "",
+        "policyURL": ""
+      }
+    ]
+  },
+  "identifier": "D7D88CC1",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_askToBuyEnabled": false,
+    "_billingGracePeriodEnabled": false,
+    "_billingIssuesEnabled": false,
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_renewalBillingIssuesEnabled": false,
+    "_storefront": "USA",
+    "_storeKitErrors": [],
+    "_timeRate": 0
+  },
+  "subscriptionGroups": [
+    {
+      "id": "21648158",
+      "localizations": [],
+      "name": "Pro subscription",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "17.99",
+          "familyShareable": false,
+          "groupNumber": 2,
+          "internalID": "6743118338",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "locale": "en_US",
+              "displayName": "Annual",
+              "description": "ScreenVeil Pro subscription"
+            }
+          ],
+          "productID": "com.arffis.ScreenCensor.annual",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Annual",
+          "subscriptionGroupID": "21648158",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "2.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6743118425",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "locale": "en_US",
+              "displayName": "Monthly",
+              "description": "ScreenVeil Pro subscription"
+            }
+          ],
+          "productID": "com.arffis.ScreenCensor.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Monthly",
+          "subscriptionGroupID": "21648158",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

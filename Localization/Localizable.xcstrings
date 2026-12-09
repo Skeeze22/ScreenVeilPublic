@@ -1,0 +1,5696 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Gif_not_found" : {
+      "comment" : "GIF не найдено",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GIF nicht gefunden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GIF Not Found"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GIF no encontrado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GIF introuvable"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GIF не найдено"
+          }
+        }
+      },
+      "extractionState" : "manual"
+    },
+    "Image_not_found" : {
+      "comment" : "Изображение не найдено",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bild nicht gefunden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image Not Found"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imagen no encontrada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image non trouvée"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изображение не найдено"
+          }
+        }
+      },
+      "extractionState" : "manual"
+    },
+    "Web_page_not_found" : {
+      "comment" : "Веб-страница не найдена",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Webseite nicht gefunden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Web Page Not Found"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Página WEB no encontrada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page WEB introuvable"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WEB-страница не найдена"
+          }
+        }
+      },
+      "extractionState" : "manual"
+    },
+    "%@" : {
+      "comment" : "Не переводить",
+      "shouldTranslate" : false
+    },
+    "%@ %@" : {
+      "comment" : "Не переводить",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      },
+      "shouldTranslate" : false
+    },
+    "%lld" : {
+      "comment" : "Ползунок, позволяющий пользователю регулировать радиус скругления углов панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        }
+      }
+    },
+    "About" : {
+      "comment" : "О программе",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acerca de"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À propos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "О программе"
+          }
+        }
+      }
+    },
+    "Add_dynamic_panel" : {
+      "comment" : "Добавить динамическую панель",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dynamisches Panel hinzufügen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add dynamic panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agregar panel dinámico"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un panneau dynamique"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить динамическую панель"
+          }
+        }
+      }
+    },
+    "Add_static_panel" : {
+      "comment" : "Добавить ститичную панель",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statisches Panel hinzufügen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add static panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agregar panel estático"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter un panneau statique"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить статичную панель"
+          }
+        }
+      }
+    },
+    "Align_center" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zentriert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Center"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Centro"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Au centre"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По центру"
+          }
+        }
+      }
+    },
+    "Align_leading" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Linksbündig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leading"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Izquierda"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À gauche"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По левому краю"
+          }
+        }
+      }
+    },
+    "Align_trailing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechtsbündig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trailing"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Derecha"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À droite"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По правому краю"
+          }
+        }
+      }
+    },
+    "All_panels_in_preset" : {
+      "comment" : "Доступные панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verfügbare Panels"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Available panels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paneles disponibles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneaux disponibles"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступные панели"
+          }
+        }
+      }
+    },
+    "all_rights_reserved" : {
+      "comment" : "все права защищены",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© Arffis 2024-2026. Alle Rechte vorbehalten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© Arffis 2024-2026. All rights reserved."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© Arffis 2024-2026. Todos los derechos reservados."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© Arffis 2024-2026. Tous droits réservés."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© Arffis 2024-2026. Все права защищены."
+          }
+        }
+      }
+    },
+    "All_settings_shortcuts" : {
+      "comment" : "Общие настройки",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allgemeine Einstellungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General settings"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración general"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paramètres généraux"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Общие настройки"
+          }
+        }
+      }
+    },
+    "app_name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        }
+      }
+    },
+    "App_name_about" : {
+      "comment" : "Название приложения в About",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ScreenVeil"
+          }
+        }
+      }
+    },
+    "Black_panel" : {
+      "comment" : "Черная панель",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schwarzes Panel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Black panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel negro"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau noir"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Черная панель"
+          }
+        }
+      }
+    },
+    "Black_panel_with_dots" : {
+      "comment" : "Открыть новую черную панель:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues schwarzes Panel öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open new black panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir nuevo panel negro:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un nouveau panneau noir :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть новую черную панель:"
+          }
+        }
+      }
+    },
+    "Blur_panel" : {
+      "comment" : "Затемненная панель",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unscharfes Panel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blurred Panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel difuminado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau flou"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Затемненная панель"
+          }
+        }
+      }
+    },
+    "Blur_panel_with_dots" : {
+      "comment" : "открыть новую затемненную панель:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues unscharfes Panel öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a new blurred panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir nuevo panel difuminado:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un nouveau panneau flou :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть новую затемненную панель:"
+          }
+        }
+      }
+    },
+    "Buy_a_pro" : {
+      "comment" : "Купить PRO подписку",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO-Abonnement kaufen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buy a PRO Subscription"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comprar una suscripción PRO"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acheter un abonnement PRO"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Купить PRO подписку"
+          }
+        }
+      }
+    },
+    "Buy_pro_CTA" : {
+      "comment" : "Пользуйтесь всем функционалом без ограничений",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nutzen Sie alle Funktionen ohne Einschränkungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use all features without limitations"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilice todas las funciones sin limitaciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez toutes les fonctionnalités sans limitations"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пользуйтесь всем функционалом без ограничений"
+          }
+        }
+      }
+    },
+    "Buy_pro_reason_0" : {
+      "comment" : "К сожалению, в бесплатной версии доступно отображение только одной динамической панели одновременно",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leider kann in der kostenlosen Version nur ein dynamisches Panel gleichzeitig angezeigt werden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unfortunately, the free version only allows displaying one dynamic panel at a time"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desafortunadamente, la versión gratuita solo permite mostrar un panel dinámico a la vez"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Malheureusement, la version gratuite ne permet d'afficher qu'un seul panneau dynamique à la fois"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "К сожалению, в бесплатной версии доступно отображение только одной динамической панели одновременно"
+          }
+        }
+      }
+    },
+    "Buy_pro_reason_1" : {
+      "comment" : "К сожалению, в бесплатной версии приложения можно сохранить только два пресете",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leider können in der kostenlosen Version nur zwei Voreinstellungen gespeichert werden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unfortunately, the free version only allows saving two presets"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desafortunadamente, la versión gratuita solo permite guardar dos preajustes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Malheureusement, la version gratuite ne permet de sauvegarder que deux préréglages"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "К сожалению, в бесплатной версии приложения можно сохранить только два пресета"
+          }
+        }
+      }
+    },
+    "Buy_pro_reason_2" : {
+      "comment" : "К сожалению, в бесплатной версии можно отобразить только 6 панелей одновременно",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leider können in der kostenlosen Version nur 6 Panels gleichzeitig angezeigt werden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unfortunately, the free version only allows displaying 6 panels at a time"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desafortunadamente, la versión gratuita solo permite mostrar 6 paneles a la vez"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Malheureusement, la version gratuite ne permet d'afficher que 6 panneaux à la fois"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "К сожалению, в бесплатной версии можно отобразить только 6 панелей одновременно"
+          }
+        }
+      }
+    },
+    "Buy_pro_subs" : {
+      "comment" : "Приобрести подписку",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO-Abonnement kaufen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Purchase a Pro Subscription"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comprar una suscripción Pro"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acheter un abonnement Pro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приобрести Pro подписку"
+          }
+        }
+      }
+    },
+    "Buy_pro_subscroption" : {
+      "comment" : "Приобрести Pro подписку",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO-Abonnement kaufen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Purchase a Pro Subscription"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comprar una suscripción Pro"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acheter un abonnement Pro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приобрести Pro подписку"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "comment" : "Отмена",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
+          }
+        }
+      }
+    },
+    "Capture_guidance_body" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verwenden Sie für private Informationen ein undurchsichtiges Panel und prüfen Sie die Vorschau oder Aufnahme. Bei der Aufnahme einzelner Fenster oder Apps fehlen ScreenVeil-Panels möglicherweise. Glas- und transparente Panels verdecken Inhalte nicht vollständig. Nach dem Ausblenden oder Beenden sind die Inhalte wieder sichtbar."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use an opaque panel for private information and check the actual preview or recording. Capturing a single window or app may omit ScreenVeil panels. Glass and translucent panels do not fully hide the content underneath. Hidden panels and quitting ScreenVeil make that content visible again."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa un panel opaco para la información privada y comprueba la vista previa o grabación. La captura de una ventana o app puede omitir los paneles de ScreenVeil. Los paneles translúcidos no ocultan todo el contenido. Al ocultar los paneles o salir, el contenido vuelve a verse."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilisez un panneau opaque pour les données privées et vérifiez l’aperçu ou l’enregistrement. La capture d’une fenêtre ou d’une app peut exclure les panneaux ScreenVeil. Les panneaux translucides ne masquent pas entièrement le contenu. Masquer les panneaux ou quitter ScreenVeil rend le contenu à nouveau visible."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Для скрытия приватных данных используйте непрозрачную панель и проверьте результат в превью или записи. При захвате отдельного окна или приложения панели ScreenVeil могут не попадать в трансляцию. Стеклянные и полупрозрачные панели не полностью скрывают содержимое. После скрытия панелей или выхода из ScreenVeil содержимое снова видно."
+          }
+        }
+      }
+    },
+    "Capture_guidance_title" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor dem Teilen des Bildschirms"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before sharing your screen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Antes de compartir la pantalla"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avant de partager votre écran"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перед демонстрацией экрана"
+          }
+        }
+      }
+    },
+    "Change_corner_radius_param" : {
+      "comment" : "Изменение значения скругления углов:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eckenradiuswert ändern:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change corner radius value:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambiar el valor del radio de las esquinas:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifier la valeur du rayon des coins :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменение значения скругления углов:"
+          }
+        }
+      }
+    },
+    "Change_text_size" : {
+      "comment" : "Изменить разамер текста:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textgröße ändern:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change text size:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambiar el tamaño del texto:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifier la taille du texte :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить размер текста:"
+          }
+        }
+      }
+    },
+    "Close_all_panels" : {
+      "comment" : "Закрыть все панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Panels schließen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close All Panels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerrar todos los paneles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermer tous les panneaux"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закрыть все панели"
+          }
+        }
+      }
+    },
+    "Close_all_panels_with_dots" : {
+      "comment" : "Закрыть все панели:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Panels schließen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close All Panels:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerrar todos los paneles:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermer tous les panneaux :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закрыть все панели:"
+          }
+        }
+      }
+    },
+    "Color_panel" : {
+      "comment" : "Цветная панель",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farbiges Panel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color Panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel de color"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau coloré"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цветная панель"
+          }
+        }
+      }
+    },
+    "Color_panel_with_dots" : {
+      "comment" : "Открыть новую цветную панель:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues farbiges Panel öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a new color panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir nuevo panel de color:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un nouveau panneau coloré :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть новую цветную панель:"
+          }
+        }
+      }
+    },
+    "Current_corner_radius" : {
+      "comment" : "Текущее значение скругления углов:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktueller Eckenradiuswert:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current corner radius value:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valor actual del radio de las esquinas:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valeur actuelle du rayon des coins :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текущее значение скругления углов:"
+          }
+        }
+      }
+    },
+    "Delete_panel" : {
+      "comment" : "Удалить панель",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel löschen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar panel"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer le panneau"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить панель"
+          }
+        }
+      }
+    },
+    "Delete_preset" : {
+      "comment" : "Удалить пресет",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voreinstellung löschen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Preset"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar preajuste"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer le préréglage"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить пресет"
+          }
+        }
+      }
+    },
+    "Disable_enable_panels_with_dots" : {
+      "comment" : "Отключить/включить элементы управления на панелях:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steuerelemente auf Panels deaktivieren/aktivieren:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disable/Enable Controls on Panels:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desactivar/Activar controles en los paneles:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activer/Désactiver les contrôles sur les panneaux :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отключить/включить элементы управления на панелях:"
+          }
+        }
+      }
+    },
+    "Display_unavailable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Bildschirm verfügbar. Die Vorlage wurde nicht gespeichert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No display is available. The preset was not saved."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay pantallas disponibles. No se guardó el ajuste."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun écran disponible. Le préréglage n’a pas été enregistré."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет доступного экрана. Пресет не сохранён."
+          }
+        }
+      }
+    },
+    "Dynamic_panels_shortcuts" : {
+      "comment" : "Динамические панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dynamische Panels"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dynamic Panels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paneles dinámicos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneaux dynamiques"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Динамические панели"
+          }
+        }
+      }
+    },
+    "Error" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehler"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erreur"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ошибка"
+          }
+        }
+      }
+    },
+    "Exit" : {
+      "comment" : "Выйти",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beenden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exit"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quitter"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выйти"
+          }
+        }
+      }
+    },
+    "Fast_Panel_management" : {
+      "comment" : "Быстрое управление панелями",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnelles Panel-Management"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fast Panel Management"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestión rápida de paneles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestion rapide des panneaux"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Быстрое управление панелями"
+          }
+        }
+      }
+    },
+    "Fast_save" : {
+      "comment" : "Быстрое сохранение",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schnelles Speichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fast Save"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardado rápido"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegarde rapide"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Быстрое сохранение"
+          }
+        }
+      }
+    },
+    "Fast_save_with_dots" : {
+      "comment" : "Быстрое сохранине панелей:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panels schnell speichern:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fast Save Panels:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardado rápido de paneles:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sauvegarde rapide des panneaux :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Быстрое сохранине панелей:"
+          }
+        }
+      }
+    },
+    "Feature_request" : {
+      "comment" : "Запросить функции",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funktionen anfordern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Request Features"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solicitar funciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demander des fonctionnalités"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запросить функции"
+          }
+        }
+      }
+    },
+    "FeedBack" : {
+      "comment" : "Отзывы и предложения",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feedback und Vorschläge"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feedback and Suggestions"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comentarios y sugerencias"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commentaires et suggestions"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отзывы и предложения"
+          }
+        }
+      }
+    },
+    "File_not_selected" : {
+      "comment" : "Файл не выбран",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Datei ausgewählt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No File Selected"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ningún archivo seleccionado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun fichier sélectionné"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл не выбран"
+          }
+        }
+      }
+    },
+    "Fonts" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schriften"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonts"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fuentes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Polices"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шрифты"
+          }
+        }
+      }
+    },
+    "General" : {
+      "comment" : "Основное",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allgemein"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Général"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Основное"
+          }
+        }
+      }
+    },
+    "GIF_panel" : {
+      "comment" : "Панель с GIF",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GIF Panel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GIF Panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel de GIF"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau GIF"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Панель с GIF"
+          }
+        }
+      }
+    },
+    "GIF_panel_with_dots" : {
+      "comment" : "Открыть новую панель с GIF:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues GIF Panel öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a new GIF panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir nuevo panel de GIF:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un nouveau panneau GIF :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть новую панель с GIF:"
+          }
+        }
+      }
+    },
+    "Glass_panel" : {
+      "comment" : "Стеклянная панель",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glas Panel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glass Panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel de vidrio"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau en verre"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стеклянная панель"
+          }
+        }
+      }
+    },
+    "Glass_panel_with_dots" : {
+      "comment" : "Открыть новую стеклянную панель:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Glas Panel öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a new glass panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir nuevo panel de vidrio:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un nouveau panneau en verre :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть новую стеклянную панель:"
+          }
+        }
+      }
+    },
+    "Got_idea" : {
+      "comment" : "Got a great idea for a new feature? Or maybe something isn't working as expected? Let us know and we'll try our best to improve.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haben Sie eine tolle Idee für ein neues Feature? Oder funktioniert etwas nicht wie erwartet? Lassen Sie es uns wissen und wir werden unser Bestes tun, um es zu verbessern."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Got a great idea for a new feature? Or maybe something isn't working as expected? Let us know and we'll try our best to improve."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Tienes una gran idea para una nueva función? ¿O tal vez algo no funciona como se esperaba? Háznoslo saber y haremos todo lo posible para mejorar."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vous avez une idée géniale pour une nouvelle fonctionnalité ? Ou peut-être que quelque chose ne fonctionne pas comme prévu ? Faites-le nous savoir et nous ferons de notre mieux pour nous améliorer."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У вас есть отличная идея для новой функции? Или, возможно, что-то работает не так, как ожидалось? Дайте нам знать, и мы сделаем все возможное, чтобы улучшить приложение."
+          }
+        }
+      }
+    },
+    "Hide_all_active_panels" : {
+      "comment" : "Спрятать все активные панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle aktiven Panels ausblenden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide All Active Panels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar todos los paneles activos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer tous les panneaux actifs"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спрятать все активные панели"
+          }
+        }
+      }
+    },
+    "Hide_all_panels_with_dots" : {
+      "comment" : "Спрятать все активные панели:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle aktiven Panels ausblenden:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide All Active Panels:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar todos los paneles activos:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer tous les panneaux actifs :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спрятать все активные панели:"
+          }
+        }
+      }
+    },
+    "Hide_ui_on_panels" : {
+      "comment" : "Убрать элементы управления на панелях",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UI auf Panels ausblenden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide UI on Panels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocultar la interfaz de usuario en los paneles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer les éléments de contrôle sur les panneaux"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать элементы управления на панелях"
+          }
+        }
+      }
+    },
+    "Image_panel" : {
+      "comment" : "Панель с картинкой",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bild Panel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image Panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel de imagen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau avec image"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Панель с картинкой"
+          }
+        }
+      }
+    },
+    "Image_panel_with_dots" : {
+      "comment" : "Открыть новую панель с картинкой:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Bild Panel öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a new image panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir nuevo panel de imagen:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un nouveau panneau avec image :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть новую панель с картинкой:"
+          }
+        }
+      }
+    },
+    "Instruction_Title" : {
+      "comment" : "Инструкция для пользователей приложения ScreenVeil",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anleitung für die Benutzer der App ScreenVeil"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "User Guide for the ScreenVeil App"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrucciones para los usuarios de la aplicación ScreenVeil"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instructions pour les utilisateurs de l’application ScreenVeil"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Инструкция для пользователей приложения ScreenVeil"
+          }
+        }
+      }
+    },
+    "Instructions" : {
+      "comment" : "Инструкции",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anweisungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instructions"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrucciones"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instructions"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Инструкции"
+          }
+        }
+      }
+    },
+    "Instructions_markdown" : {
+      "comment" : "Shared instruction screen. Localized Markdown content; layout lives in InstructionsView.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "## **1. Starten der Anwendung**\n- Nach dem Start erscheint das **ScreenVeil**-Symbol in der macOS-Menüleiste.\n- Klicken Sie auf das Symbol, um das Menü mit allen Funktionen zu öffnen.\n---\n\n## **2. Verwalten von Panels**\n\n- **Gespeicherte Voreinstellung auswählen**\n    - Beim Überfahren erscheint eine Liste gespeicherter Voreinstellungen.\n    - Wenn keine Voreinstellungen vorhanden sind – passiert nichts.\n    - Auswählen einer Voreinstellung zeigt alle Panels aus dem Speicher auf dem Bildschirm an.\n    - Voreinstellungen sind für das schnelle Hinzufügen von Panels mit fertigen Einstellungen und Platzierung erforderlich. Das erlaubt, sie bei häufiger Nutzung nicht zu konfigurieren. Sie können Voreinstellungen über die App-Einstellungen löschen und ändern. \n\n- **Alle aktiven Panels anzeigen** – zeigt alle Panels an, die derzeit aktiv sind (zum Bildschirm hinzugefügt).\n\n- **Alle aktiven Panels ausblenden** – blendet alle Panels auf dem Bildschirm aus. Drücken der Taste löscht hinzugefügte Panels nicht.\n\n- **Steuerelemente auf Panels ausblenden/anzeigen** – blendet/zeigt Schließen- und Einstellungssymbole auf allen Panels auf dem Bildschirm aus/an.\n\n- **Aktuelle Panel-Anordnung speichern**\n    - Beim Überfahren sind zwei Optionen verfügbar:\n        - **Schnelles Speichern** – speichert aktuelle offene Panels sofort in einer Voreinstellung. Als Name der Voreinstellung wird das aktuelle Datum und die Uhrzeit festgelegt.\n        - **Nach Name speichern** – öffnet ein Fenster zur Eingabe des Voreinstellungsnamens.\n    - Einschränkungen:\n        - Ohne PRO-Abonnement können bis zu **2 Voreinstellungen** gespeichert werden.\n        - Mit PRO-Abonnement – Voreinstellungen können in **unbegrenzter** Menge gespeichert werden.\n\n- **Alle Panels auf Bildschirm verschieben**\n    - Beim Überfahren erscheint eine Liste verfügbarer Bildschirme.\n    - Auswählen eines Bildschirms verschiebt alle Panels darauf\n    - Wenn der ausgewählte Bildschirm kleiner ist als der, auf dem die Panels installiert waren, werden die Panels verschoben.\n\n- **Alle Panels schließen** – schließt alle Panels ohne Speichern ihrer Einstellungen und Positionen.\n---\n\n## **3. Schnelles Verwalten von Panels**\n\n- **Statisches Panel hinzufügen**\n    - Beim Überfahren können Sie auswählen: **Schwarzes, Glas, Unscharfes, Farbiges**.\n    - Das Panel erscheint in der Mitte des aktiven Bildschirms.\n\n- **Dynamisches Panel hinzufügen**\n    - Verfügbare Typen: **Text, mit Bild, mit Video, mit Webseite, mit GIF**.\n    - Das Panel erscheint in der Mitte des aktiven Bildschirms.\n\n- Einschränkungen:\n    - Ohne PRO-Abonnement – maximal **6 Panels** können gleichzeitig hinzugefügt werden, davon nur **1 dynamisch**. Überschreiten des Limits zeigt ein Fenster mit Vorschlag zum Abonnieren.\n    - Mit PRO-Abonnement – **keine Einschränkungen**.\n---\n\n## **4. Panels und ihre Einstellungen**\n\n- Jedes Panel hat:\n    - Schließen-Taste (X).\n    - Einstellungen-Taste (⚙).\n\n- Klicken auf ⚙ öffnet das Fenster mit Panel-Parametern.\n    - Hier können Sie Panel-Einstellungen ändern.\n    - Klicken auf **Speichern** wendet Änderungen an.\n    - Das Einstellungsfenster ist immer unter den Hauptfenstern.\n---\n\n## 5. Panel-Typen\n\n- **Schwarzes Panel**:\n    - Einfaches schwarzes Panel, das alle darunterliegenden Objekte vollständig abdeckt.\n    - In den Einstellungen können Sie den Eckenradius des Panels festlegen.\n\n- **Glas Panel**:\n    - Einfaches farbloses Panel mit Milchglaseffekt, das alle darunterliegenden Objekte abdeckt.\n    - Erhält die Hauptfarben der darunterliegenden Objekte, erlaubt jedoch nicht, ihren Inhalt zu erkennen.\n    - In den Einstellungen können Sie den Eckenradius des Panels festlegen.\n\n- **Unscharfes Panel**:\n    - Einfaches Panel mit Farb- und Deckkraftauswahl, deckt darunterliegende Objekte nicht vollständig ab,\n    - Kann verwendet werden, um Objekte abzudecken, die keinen Akzent benötigen.\n    - In den Einstellungen können Sie Eckenradius, Deckkraft und Panel-Farbe festlegen.\n\n- **Farbiges Panel**:\n    - Einfaches Panel mit Farbauswahl, das alle darunterliegenden Objekte abdeckt.\n    - In den Einstellungen können Sie Eckenradius und Panel-Farbe festlegen.\n\n- **Text Panel**:\n    - Dynamisches Panel mit Farbauswahl und benutzerdefiniertem Text, das alle darunterliegenden Objekte abdeckt.\n    - In den Einstellungen können Sie Eckenradius und Panel-Farbe festlegen.\n    - In den Einstellungen können Sie benutzerdefinierten Text eingeben, gewünschte Schriftart, Farbe und Textgröße auswählen.\n    - Menge des angezeigten Texts hängt von seinem Umfang und der Panel-Größe ab.\n\n- **Bild Panel**:\n    - Dynamisches Panel mit benutzerdefiniertem Bild, das alle darunterliegenden Objekte mit Bildinhalt abdeckt.\n    - In den Einstellungen können Sie den Eckenradius des Panels festlegen.\n    - In den Einstellungen können Sie das Bild auswählen, das im Panel angezeigt wird (Zugriff auf Dateien erforderlich).\n    - Verfügbare Dateitypen: .png, .jpeg, .heic, .heif, .livePhoto, .webP, .tiff, .bmp, .svg, .rawImage, .image.\n    - Bild passt sich nicht an Panel-Proportionen an, daher müssen Sie das Panel selbst strecken, damit das gesamte Bild ohne Beschneidung passt.\n\n- **Video Panel**:\n    - Dynamisches Panel mit benutzerdefiniertem Video, das alle darunterliegenden Objekte abdeckt.\n    - In den Einstellungen können Sie den Eckenradius des Panels festlegen.\n    - In den Einstellungen können Sie das Video auswählen, das im Panel angezeigt wird (Zugriff auf Dateien erforderlich).\n    - Verfügbare Dateitypen: .quickTimeMovie, .mpeg, .mpeg2Video, .mpeg2TransportStream, .mpeg4Movie, .appleProtectedMPEG4Video, .avi, .audiovisualContent, .movie, .video.\n    - In den Einstellungen können Sie einen Link zum Video einfügen, das im Panel angezeigt wird (Link muss zu einer Videodatei führen).\n    - Verfügbare Dateitypen über Link: .mp4, webm, ogg.\n    - Video passt sich nicht an Panel-Proportionen an, daher müssen Sie das Panel selbst strecken, damit der gesamte Inhalt ohne Beschneidung und schwarze Balken passt.\n\n- **WEB Panel**:\n    - Dynamisches Panel mit benutzerdefinierter Webseite, das alle darunterliegenden Objekte abdeckt.\n    - In den Einstellungen können Sie den Eckenradius des Panels festlegen.\n    - In den Einstellungen können Sie einen Link zur Webseite einfügen, die im Panel angezeigt wird.\n    - Interaktion mit der Webseite aus dem Panel ist nicht möglich, daher bereiten Sie den Inhalt vor, den Sie im Panel platzieren möchten.\n\n- **GIF Panel**:\n    - Dynamisches Panel mit benutzerdefiniertem GIF-Bild, das alle darunterliegenden Objekte abdeckt.\n    - In den Einstellungen können Sie den Eckenradius des Panels festlegen.\n    - In den Einstellungen können Sie das GIF-Bild auswählen, das im Panel angezeigt wird (Zugriff auf Dateien erforderlich).\n___\n\n## **6. Zusätzliche Menüfunktionen**\n\n- **PRO-Abonnement kaufen** – öffnet Abonnementfenster.\n- **Einstellungen** – öffnet App-Einstellungsfenster.\n- **Anleitungen** – öffnet Hilfe (SIE SIND HIER).\n- **Fehler melden** – öffnet E-Mail zum Kontaktieren des Entwicklers.\n- **Beenden** – schließt die Anwendung vollständig.\n---\n\n## **7. App-Einstellungen**\nEinstellungen haben vier Abschnitte:\n1. **Allgemein**\n- Kontrollkästchen „Beim Systemstart öffnen“. Legt fest, dass die App beim Systemanmelden geöffnet wird.\n- Kontrollkästchen „Symbol im Dock anzeigen“. Blendet Symbol im Dock aus oder ein. Symbol ist für die Nutzung der App nicht notwendig.\n\n2. **Gespeicherte Voreinstellungen**\n- Wenn Sie keine gespeicherten Voreinstellungen haben, wird im Fenster eine Nachricht darüber angezeigt.\n- Wenn Sie gespeicherte Voreinstellungen haben, werden Voreinstellungsnamen in der linken Spalte im Fenster angezeigt \n- Klicken auf einen Voreinstellungsnamen öffnet eine zusätzliche Spalte mit der Liste der Panels in dieser Voreinstellung.\n- Standardmäßig zeigt die Auswahl einer Voreinstellung das erste Panel und seine aktuelle Ansicht im rechten Teil des Fensters an.\n- Um ein anderes in der Voreinstellung gespeichertes Panel auszuwählen, wählen Sie es in der Liste in der zweiten Spalte aus.\n- Jedes Panel hat eine Taste „Panel-Einstellungen“, die ein Fenster öffnet, um Änderungen an Panel-Einstellungen vorzunehmen. Mehr zu Panel-Einstellungen in Abschnitt 5.\n- Rechtsklick auf Voreinstellungsname oder Panel zeigt Taste „Löschen“, mit der Sie die Voreinstellung oder einzelnes Panel aus der Voreinstellung vollständig löschen können\n\n3. **Tastenkombinationen**\n- Sie können Tastenkombinationen für alle Hauptfunktionen einstellen.\n- Standardmäßig sind Tastenkombinationen nicht festgelegt, Sie können notwendige selbst festlegen.\n\n4. **Über**\n- Grundlegende App-Informationen sind aufgeführt.\n- Es gibt eine Taste zum Wechsel zu PRO-Abonnement. \n- Wenn Sie ein PRO-Abonnement haben, wird die Taste nicht angezeigt, stattdessen wird das Enddatum und die Uhrzeit des Abonnements angezeigt.\n- Tasten „Fehler melden“ und „Neue Funktionen anfragen“ (öffnen E-Mail zum Kontaktieren des Entwicklers)."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "## **1. Launching the Application**\n- After launching, the **ScreenVeil** icon will appear in the macOS menu bar.\n- Click on the icon to open the menu with all functions.\n---\n\n## **2. Managing Panels**\n\n- **Select Saved Preset**\n    - On hover, a list of saved presets will appear.\n    - If there are no presets – nothing will happen.\n    - Selecting a preset will display all panels from the save on the screen.\n    - Presets are needed for quick addition of panels with ready settings and placement. This allows not to configure them with frequent use. You can delete and change presets through the app settings. \n\n- **Show All Active Panels** – displays all panels that are currently active (added to the screen).\n\n- **Hide All Active Panels** – hides all panels on the screen. Pressing the button does not delete added panels.\n\n- **Hide/Show Controls on Panels** – hides/shows close and settings icons on all panels on the screen.\n\n- **Save Current Panel Layout**\n    - On hover, two options are available:\n        - **Quick Save** – instantly saves current open panels to a preset. The preset name will be set to the current date and time.\n        - **Save by Name** – opens a window to enter the preset name.\n    - Limitations:\n        - Without PRO subscription, up to **2 presets** can be saved.\n        - With PRO subscription – presets can be saved in **unlimited** quantity.\n\n- **Move All Panels to Screen**\n    - On hover, a list of available screens will appear.\n    - Selecting a screen will move all panels to it\n    - If the selected screen is smaller than the one where the panels were installed, the panels will be shifted.\n\n- **Close All Panels** – closes all panels without saving their settings and positions.\n---\n\n## **3. Quick Panel Management**\n\n- **Add Static Panel**\n    - On hover, you can select: **Black, Glass, Blurred, Colored**.\n    - The panel appears in the center of the active screen.\n\n- **Add Dynamic Panel**\n    - Available types: **Text, with Image, with Video, with Web Page, with GIF**.\n    - The panel appears in the center of the active screen.\n\n- Limitations:\n    - Without PRO subscription – maximum **6 panels** can be added at the same time, of which only **1 can be dynamic**. Exceeding the limit shows a window suggesting to subscribe.\n    - With PRO subscription – **no limitations**.\n---\n\n## **4. Panels and Their Settings**\n\n- Each panel has:\n    - Close button (X).\n    - Settings button (⚙).\n\n- Clicking on ⚙ opens the panel parameters window.\n    - Here you can change panel settings.\n    - Clicking **Save** applies changes.\n    - The settings window is always below the main windows.\n---\n\n## 5. Panel Types\n\n- **Black Panel**:\n    - Simple black panel, completely covering all objects underneath it.\n    - In settings, you can set the corner radius of the panel.\n\n- **Glass Panel**:\n    - Simple colorless panel with frosted glass effect, covering all objects underneath it.\n    - Preserves main colors of objects located underneath, but does not allow recognizing their content.\n    - In settings, you can set the corner radius of the panel.\n\n- **Blurred Panel**:\n    - Simple panel with color and opacity selection, does not completely cover objects underneath it,\n    - Can be used to cover objects not needing emphasis.\n    - In settings, you can set corner radius, opacity, and panel color.\n\n- **Colored Panel**:\n    - Simple panel with color selection, covering all objects underneath it.\n    - In settings, you can set corner radius and panel color.\n\n- **Text Panel**:\n    - Dynamic panel with color selection and custom text, covering all objects underneath it.\n    - In settings, you can set corner radius and panel color.\n    - In settings, you can enter custom text, select desired font, color, and text size.\n    - Amount of displayed text depends on its volume and panel size.\n\n- **Image Panel**:\n    - Dynamic panel with custom image, covering all objects underneath with image content.\n    - In settings, you can set the corner radius of the panel.\n    - In settings, you can select the image to display in the panel (file access required).\n    - Available file types: .png, .jpeg, .heic, .heif, .livePhoto, .webP, .tiff, .bmp, .svg, .rawImage, .image.\n    - Image does not adjust to panel proportions, so you need to stretch the panel yourself so the entire image fits without cropping.\n\n- **Video Panel**:\n    - Dynamic panel with custom video, covering all objects underneath it.\n    - In settings, you can set the corner radius of the panel.\n    - In settings, you can select the video to display in the panel (file access required).\n    - Available file types: .quickTimeMovie, .mpeg, .mpeg2Video, .mpeg2TransportStream, .mpeg4Movie, .appleProtectedMPEG4Video, .avi, .audiovisualContent, .movie, .video.\n    - In settings, you can insert a link to the video to display in the panel (link must lead to a video file).\n    - Available file types via link: .mp4, webm, ogg.\n    - Video does not adjust to panel proportions, so you need to stretch the panel yourself so all content fits without cropping and black bars.\n\n- **Web Panel**:\n    - Dynamic panel with custom web page, covering all objects underneath it.\n    - In settings, you can set the corner radius of the panel.\n    - In settings, you can insert a link to the web page to display in the panel.\n    - Interaction with the web page from the panel is not possible, so prepare the content you want to place in the panel in advance.\n\n- **GIF Panel**:\n    - Dynamic panel with custom GIF image, covering all objects underneath it.\n    - In settings, you can set the corner radius of the panel.\n    - In settings, you can select the GIF image to display in the panel (file access required).\n___\n\n## **6. Additional Menu Functions**\n\n- **Purchase Pro Subscription** – opens subscription window.\n- **Settings** – opens app settings window.\n- **Instructions** – opens help (YOU ARE HERE).\n- **Report Bug** – opens Email to contact developer.\n- **Quit** – completely closes the application.\n---\n\n## **7. App Settings**\nSettings have four sections:\n1. **General**\n- Checkbox “Open at System Startup”. Sets the app to open on system login.\n- Checkbox “Show Icon in Dock”. Hides or shows icon in Dock. Icon is not necessary for using the app.\n\n2. **Saved Presets**\n- If you have no saved presets, a message about it will be shown in the window.\n- If you have saved presets, preset names will be displayed in the left column in the window \n- Clicking on a preset name opens an additional column with the list of panels in this preset.\n- By default, selecting a preset displays the first panel and its current view in the right part of the window.\n- To select another panel saved in the preset, select it in the list in the second column.\n- Each panel has a “Panel Settings” button, which opens a window to make changes to panel settings. More about panel settings in section 5.\n- Right-clicking on preset name or panel shows “Delete” button, clicking which you can completely delete the preset or individual panel from the preset\n\n3. **Shortcuts**\n- You can set hotkeys for all main functions.\n- By default, shortcuts are not set, you can set necessary ones yourself.\n\n4. **About**\n- Basic app information is listed.\n- There is a button to go to PRO subscription. \n- If you have a PRO subscription, the button will not be displayed, instead the subscription end date and time will be shown.\n- “Report Bug” and “Request New Features” buttons (open Email to contact developer)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "## **1. Lanzamiento de la aplicación**\n- Después del lanzamiento, aparecerá el icono **ScreenVeil** en la barra de menú de macOS.\n- Haz clic en el icono para abrir el menú con todas las funciones.\n---\n\n## **2. Gestión de paneles**\n\n- **Seleccionar preajuste guardado**\n    - Al pasar el mouse, aparecerá una lista de preajustes guardados.\n    - Si no hay preajustes – no pasará nada.\n    - Seleccionar un preajuste mostrará todos los paneles del guardado en la pantalla.\n    - Los preajustes son necesarios para agregar rápidamente paneles con configuraciones listas y ubicación. Esto permite no configurarlos con uso frecuente. Puedes eliminar y cambiar preajustes a través de la configuración de la app. \n\n- **Mostrar todos los paneles activos** – muestra todos los paneles que están actualmente activos (agregados a la pantalla).\n\n- **Ocultar todos los paneles activos** – oculta todos los paneles en la pantalla. Presionar el botón no elimina los paneles agregados.\n\n- **Ocultar/Mostrar controles en paneles** – oculta/muestra iconos de cierre y configuración en todos los paneles en la pantalla.\n\n- **Guardar disposición actual de paneles**\n    - Al pasar el mouse, dos opciones disponibles:\n        - **Guardado rápido** – guarda instantáneamente los paneles abiertos actuales en un preajuste. El nombre del preajuste se establecerá en la fecha y hora actuales.\n        - **Guardar por nombre** – abre una ventana para ingresar el nombre del preajuste.\n    - Limitaciones:\n        - Sin suscripción PRO, se pueden guardar hasta **2 preajustes**.\n        - Con suscripción PRO – preajustes se pueden guardar en **cantidad ilimitada**.\n\n- **Mover todos los paneles a la pantalla**\n    - Al pasar el mouse, aparecerá una lista de pantallas disponibles.\n    - Seleccionar una pantalla moverá todos los paneles a ella\n    - Si la pantalla seleccionada es más pequeña que la en la que estaban instalados los paneles, los paneles se desplazarán.\n\n- **Cerrar todos los paneles** – cierra todos los paneles sin guardar sus configuraciones y posiciones.\n---\n\n## **3. Gestión rápida de paneles**\n\n- **Agregar panel estático**\n    - Al pasar el mouse, puedes seleccionar: **Negro, Vidrio, Difuminado, Coloreado**.\n    - El panel aparece en el centro de la pantalla activa.\n\n- **Agregar panel dinámico**\n    - Tipos disponibles: **Texto, con imagen, con video, con página web, con GIF**.\n    - El panel aparece en el centro de la pantalla activa.\n\n- Limitaciones:\n    - Sin suscripción PRO – se pueden agregar máximo **6 paneles** al mismo tiempo, de los cuales solo **1 puede ser dinámico**. Exceder el límite muestra una ventana sugiriendo suscribirse.\n    - Con suscripción PRO – **sin limitaciones**.\n---\n\n## **4. Paneles y sus configuraciones**\n\n- Cada panel tiene:\n    - Botón de cierre (X).\n    - Botón de configuraciones (⚙).\n\n- Hacer clic en ⚙ abre la ventana de parámetros del panel.\n    - Aquí puedes cambiar las configuraciones del panel.\n    - Hacer clic en **Guardar** aplica los cambios.\n    - La ventana de configuraciones siempre está debajo de las ventanas principales.\n---\n\n## 5. Tipos de paneles\n\n- **Panel negro**:\n    - Panel negro simple, cubriendo completamente todos los objetos debajo de él.\n    - En configuraciones, puedes establecer el radio de redondeo de las esquinas del panel.\n\n- **Panel vidrio**:\n    - Panel simple sin color con efecto de vidrio esmerilado, cubriendo todos los objetos debajo de él.\n    - Conserva los colores principales de los objetos ubicados debajo, pero no permite reconocer su contenido.\n    - En configuraciones, puedes establecer el radio de redondeo de las esquinas del panel.\n\n- **Panel difuminado**:\n    - Panel simple con selección de color y opacidad, no cubre completamente los objetos debajo de él,\n    - Puede usarse para cubrir objetos que no necesitan énfasis.\n    - En configuraciones, puedes establecer radio de redondeo de esquinas, opacidad y color del panel.\n\n- **Panel coloreado**:\n    - Panel simple con selección de color, cubriendo todos los objetos debajo de él.\n    - En configuraciones, puedes establecer radio de redondeo de esquinas y color del panel.\n\n- **Panel de texto**:\n    - Panel dinámico con selección de color y texto personalizado, cubriendo todos los objetos debajo de él.\n    - En configuraciones, puedes establecer radio de redondeo de esquinas y color del panel.\n    - En configuraciones, puedes ingresar texto personalizado, seleccionar fuente deseada, color y tamaño de texto.\n    - Cantidad de texto mostrado depende de su volumen y tamaño del panel.\n\n- **Panel de imagen**:\n    - Panel dinámico con imagen personalizada, cubriendo todos los objetos debajo con contenido de imagen.\n    - En configuraciones, puedes establecer el radio de redondeo de las esquinas del panel.\n    - En configuraciones, puedes seleccionar la imagen a mostrar en el panel (acceso a archivos requerido).\n    - Tipos de archivos disponibles: .png, .jpeg, .heic, .heif, .livePhoto, .webP, .tiff, .bmp, .svg, .rawImage, .image.\n    - La imagen no se ajusta a las proporciones del panel, por lo que necesitas estirar el panel tú mismo para que toda la imagen quepa sin recorte.\n\n- **Panel de video**:\n    - Panel dinámico con video personalizado, cubriendo todos los objetos debajo de él.\n    - En configuraciones, puedes establecer el radio de redondeo de las esquinas del panel.\n    - En configuraciones, puedes seleccionar el video a mostrar en el panel (acceso a archivos requerido).\n    - Tipos de archivos disponibles: .quickTimeMovie, .mpeg, .mpeg2Video, .mpeg2TransportStream, .mpeg4Movie, .appleProtectedMPEG4Video, .avi, .audiovisualContent, .movie, .video.\n    - En configuraciones, puedes insertar un enlace al video a mostrar en el panel (el enlace debe llevar a un archivo de video).\n    - Tipos de archivos disponibles a través de enlace: .mp4, webm, ogg.\n    - El video no se ajusta a las proporciones del panel, por lo que necesitas estirar el panel tú mismo para que todo el contenido quepa sin recorte y barras negras.\n\n- **Panel WEB**:\n    - Panel dinámico con página web personalizada, cubriendo todos los objetos debajo de él.\n    - En configuraciones, puedes establecer el radio de redondeo de las esquinas del panel.\n    - En configuraciones, puedes insertar un enlace a la página web a mostrar en el panel.\n    - No se puede interactuar con la página web desde el panel, por lo que prepara el contenido que quieres colocar en el panel con anticipación.\n\n- **Panel GIF**:\n    - Panel dinámico con imagen GIF personalizada, cubriendo todos los objetos debajo de él.\n    - En configuraciones, puedes establecer el radio de redondeo de las esquinas del panel.\n    - En configuraciones, puedes seleccionar la imagen GIF a mostrar en el panel (acceso a archivos requerido).\n___\n\n## **6. Funciones adicionales del menú**\n\n- **Comprar suscripción Pro** – abre ventana de suscripción.\n- **Configuraciones** – abre ventana de configuraciones de la app.\n- **Instrucciones** – abre ayuda (ESTÁS AQUÍ).\n- **Reportar error** – abre Email para contactar al desarrollador.\n- **Salir** – cierra completamente la aplicación.\n---\n\n## **7. Configuraciones de la app**\nLas configuraciones tienen cuatro secciones:\n1. **General**\n- Casilla «Abrir al inicio del sistema». Establece la configuración para abrir la app al iniciar sesión en el sistema.\n- Casilla «Mostrar icono en Dock». Oculta o muestra icono en Dock. El icono no es necesario para usar la app.\n\n2. **Preajustes guardados**\n- Si no tienes preajustes guardados, se indicará un mensaje al respecto en la ventana.\n- Si tienes preajustes guardados, en la ventana en la columna izquierda se mostrarán los nombres de todos los preajustes guardados \n- Al hacer clic en el nombre del preajuste se abre una columna adicional con la lista de paneles de este preajuste.\n- Por defecto, al seleccionar un preajuste en la parte derecha de la ventana se muestra el primer panel y su vista actual.\n- Para seleccionar otro panel guardado en el preajuste, selecciónalo en la lista en la segunda columna.\n- Cada panel tiene un botón «Configuraciones del panel», que abre una ventana permitiendo hacer cambios en las configuraciones del panel. Más sobre configuraciones de paneles en la sección 5.\n- Al presionar el botón derecho del mouse sobre el nombre del preajuste o panel aparece el botón «Eliminar», presionándolo puedes eliminar completamente el preajuste o un panel individual del preajuste\n\n3. **Combinaciones de teclas**\n- Puedes configurar teclas rápidas para todas las funciones principales.\n- Por defecto, las combinaciones de teclas no están establecidas, puedes establecer las necesarias tú mismo.\n\n4. **Acerca de**\n- Se indica la información básica sobre la app.\n- Hay un botón para pasar a la suscripción PRO. \n- Si tienes suscripción PRO, el botón no se mostrará, en su lugar se indicará la fecha y hora de finalización de la suscripción.\n- Botones «Reportar error» y «Solicitar nuevas funciones» (abren Email para contactar al desarrollador)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "## **1. Lancement de l'application**\n- Après le lancement, l'icône **ScreenVeil** apparaîtra dans la barre de menu macOS.\n- Cliquez sur l'icône pour ouvrir le menu avec toutes les fonctions.\n---\n\n## **2. Gestion des panneaux**\n\n- **Sélectionner un préréglage enregistré**\n    - Au survol, une liste de préréglages enregistrés apparaît.\n    - S'il n'y a pas de préréglages – rien ne se passe.\n    - Sélectionner un préréglage affiche tous les panneaux de l'enregistrement à l'écran.\n    - Les préréglages sont nécessaires pour l'ajout rapide de panneaux avec des paramètres prêts et un emplacement. Cela permet de ne pas les configurer lors d'une utilisation fréquente. Vous pouvez supprimer et modifier les préréglages via les paramètres de l'application. \n\n- **Afficher tous les panneaux actifs** – affiche tous les panneaux actuellement actifs (ajoutés à l'écran).\n\n- **Masquer tous les panneaux actifs** – masque tous les panneaux à l'écran. Appuyer sur le bouton ne supprime pas les panneaux ajoutés.\n\n- **Masquer/Afficher les contrôles sur les panneaux** – masque/affiche les icônes de fermeture et de paramètres sur tous les panneaux à l'écran.\n\n- **Enregistrer la disposition actuelle des panneaux**\n    - Au survol, deux options sont disponibles :\n        - **Enregistrement rapide** – enregistre instantanément les panneaux ouverts actuels dans un préréglage. Le nom du préréglage sera défini sur la date et l'heure actuelles.\n        - **Enregistrer par nom** – ouvre une fenêtre pour entrer le nom du préréglage.\n    - Limitations :\n        - Sans abonnement PRO, jusqu'à **2 préréglages** peuvent être enregistrés.\n        - Avec abonnement PRO – les préréglages peuvent être enregistrés en **quantité illimitée**.\n\n- **Déplacer tous les panneaux vers l'écran**\n    - Au survol, une liste d'écrans disponibles apparaît.\n    - Sélectionner un écran déplace tous les panneaux vers celui-ci\n    - Si l'écran sélectionné est plus petit que celui où les panneaux étaient installés, les panneaux seront décalés.\n\n- **Fermer tous les panneaux** – ferme tous les panneaux sans enregistrer leurs paramètres et positions.\n---\n\n## **3. Gestion rapide des panneaux**\n\n- **Ajouter un panneau statique**\n    - Au survol, vous pouvez sélectionner : **Noir, Verre, Flou, Coloré**.\n    - Le panneau apparaît au centre de l'écran actif.\n\n- **Ajouter un panneau dynamique**\n    - Types disponibles : **Texte, avec image, avec vidéo, avec page web, avec GIF**.\n    - Le panneau apparaît au centre de l'écran actif.\n\n- Limitations :\n    - Sans abonnement PRO – maximum **6 panneaux** peuvent être ajoutés simultanément, dont seulement **1 dynamique**. Dépasser la limite affiche une fenêtre suggérant de s'abonner.\n    - Avec abonnement PRO – **sans limitations**.\n---\n\n## **4. Panneaux et leurs paramètres**\n\n- Chaque panneau a :\n    - Bouton de fermeture (X).\n    - Bouton de paramètres (⚙).\n\n- Cliquer sur ⚙ ouvre la fenêtre des paramètres du panneau.\n    - Ici, vous pouvez modifier les paramètres du panneau.\n    - Cliquer sur **Enregistrer** applique les changements.\n    - La fenêtre des paramètres est toujours en dessous des fenêtres principales.\n---\n\n## 5. Types de panneaux\n\n- **Panneau noir**:\n    - Panneau noir simple, couvrant complètement tous les objets en dessous.\n    - Dans les paramètres, vous pouvez définir le rayon d'arrondi des coins du panneau.\n\n- **Panneau verre**:\n    - Panneau simple sans couleur avec effet verre dépoli, couvrant tous les objets en dessous.\n    - Conserve les couleurs principales des objets situés en dessous, mais ne permet pas de reconnaître leur contenu.\n    - Dans les paramètres, vous pouvez définir le rayon d'arrondi des coins du panneau.\n\n- **Panneau flou**:\n    - Panneau simple avec sélection de couleur et opacité, ne couvre pas complètement les objets en dessous,\n    - Peut être utilisé pour couvrir les objets ne nécessitant pas d'accent.\n    - Dans les paramètres, vous pouvez définir le rayon d'arrondi des coins, l'opacité et la couleur du panneau.\n\n- **Panneau coloré**:\n    - Panneau simple avec sélection de couleur, couvrant tous les objets en dessous.\n    - Dans les paramètres, vous pouvez définir le rayon d'arrondi des coins et la couleur du panneau.\n\n- **Panneau texte**:\n    - Panneau dynamique avec sélection de couleur et texte personnalisé, couvrant tous les objets en dessous.\n    - Dans les paramètres, vous pouvez définir le rayon d'arrondi des coins et la couleur du panneau.\n    - Dans les paramètres, vous pouvez entrer un texte personnalisé, sélectionner la police désirée, la couleur et la taille du texte.\n    - Quantité de texte affiché dépend de son volume et de la taille du panneau.\n\n- **Panneau image**:\n    - Panneau dynamique avec image personnalisée, couvrant tous les objets en dessous avec le contenu de l'image.\n    - Dans les paramètres, vous pouvez définir le rayon d'arrondi des coins du panneau.\n    - Dans les paramètres, vous pouvez sélectionner l'image à afficher dans le panneau (accès aux fichiers requis).\n    - Types de fichiers disponibles : .png, .jpeg, .heic, .heif, .livePhoto, .webP, .tiff, .bmp, .svg, .rawImage, .image.\n    - L'image ne s'adapte pas aux proportions du panneau, donc vous devez étirer le panneau vous-même pour que toute l'image rentre sans rognage.\n\n- **Panneau vidéo**:\n    - Panneau dynamique avec vidéo personnalisée, couvrant tous les objets en dessous.\n    - Dans les paramètres, vous pouvez définir le rayon d'arrondi des coins du panneau.\n    - Dans les paramètres, vous pouvez sélectionner la vidéo à afficher dans le panneau (accès aux fichiers requis).\n    - Types de fichiers disponibles : .quickTimeMovie, .mpeg, .mpeg2Video, .mpeg2TransportStream, .mpeg4Movie, .appleProtectedMPEG4Video, .avi, .audiovisualContent, .movie, .video.\n    - Dans les paramètres, vous pouvez insérer un lien vers la vidéo à afficher dans le panneau (le lien doit mener à un fichier vidéo).\n    - Types de fichiers disponibles via lien : .mp4, webm, ogg.\n    - La vidéo ne s'adapte pas aux proportions du panneau, donc vous devez étirer le panneau vous-même pour que tout le contenu rentre sans rognage et bandes noires.\n\n- **Panneau WEB**:\n    - Panneau dynamique avec page web personnalisée, couvrant tous les objets en dessous.\n    - Dans les paramètres, vous pouvez définir le rayon d'arrondi des coins du panneau.\n    - Dans les paramètres, vous pouvez insérer un lien vers la page web à afficher dans le panneau.\n    - L'interaction avec la page web depuis le panneau n'est pas possible, donc préparez à l'avance le contenu que vous voulez placer dans le panneau.\n\n- **Panneau GIF**:\n    - Panneau dynamique avec image GIF personnalisée, couvrant tous les objets en dessous.\n    - Dans les paramètres, vous pouvez définir le rayon d'arrondi des coins du panneau.\n    - Dans les paramètres, vous pouvez sélectionner l'image GIF à afficher dans le panneau (accès aux fichiers requis).\n___\n\n## **6. Fonctions supplémentaires du menu**\n\n- **Acheter un abonnement Pro** – ouvre la fenêtre d'abonnement.\n- **Paramètres** – ouvre la fenêtre des paramètres de l'application.\n- **Instructions** – ouvre l'aide (VOUS ÊTES ICI).\n- **Signaler un bug** – ouvre un e-mail pour contacter le développeur.\n- **Quitter** – ferme complètement l'application.\n---\n\n## **7. Paramètres de l'application**\nLes paramètres ont quatre sections :\n1. **Général**\n- Case à cocher « Ouvrir au démarrage du système ». Définit l'ouverture de l'application à la connexion système.\n- Case à cocher « Afficher l'icône dans le Dock ». Masque ou affiche l'icône dans le Dock. L'icône n'est pas nécessaire pour utiliser l'application.\n\n2. **Préréglages enregistrés**\n- Si vous n'avez pas de préréglages enregistrés, un message à ce sujet sera affiché dans la fenêtre.\n- Si vous avez des préréglages enregistrés, les noms des préréglages seront affichés dans la colonne gauche de la fenêtre \n- Cliquer sur le nom d'un préréglage ouvre une colonne supplémentaire avec la liste des panneaux de ce préréglage.\n- Par défaut, sélectionner un préréglage affiche le premier panneau et sa vue actuelle dans la partie droite de la fenêtre.\n- Pour sélectionner un autre panneau enregistré dans le préréglage, sélectionnez-le dans la liste de la deuxième colonne.\n- Chaque panneau a un bouton « Paramètres du panneau », qui ouvre une fenêtre permettant de modifier les paramètres du panneau. Plus sur les paramètres des panneaux dans la section 5.\n- Cliquer droit sur le nom du préréglage ou du panneau affiche le bouton « Supprimer », en cliquant dessus vous pouvez supprimer complètement le préréglage ou un panneau individuel du préréglage\n\n3. **Raccourcis**\n- Vous pouvez configurer des raccourcis clavier pour toutes les fonctions principales.\n- Par défaut, les raccourcis clavier ne sont pas définis, vous pouvez définir les nécessaires vous-même.\n\n4. **À propos**\n- Les informations de base sur l'application sont indiquées.\n- Il y a un bouton pour passer à l'abonnement PRO. \n- Si vous avez un abonnement PRO, le bouton ne sera pas affiché, à la place la date et l'heure de fin de l'abonnement seront indiquées.\n- Boutons « Signaler un bug » et « Demander de nouvelles fonctionnalités » (ouvrent un e-mail pour contacter le développeur)."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "## **1. Запуск приложения**\n- После запуска в строке меню macOS появится иконка **ScreenVeil**.\n- Нажмите на иконку, чтобы открыть меню со всеми функциями.\n---\n\n## **2. Управление панелями**\n\n- **Выбрать сохранённый пресет**\n    - При наведении появится список сохранённых пресетов.\n    - Если пресетов нет – ничего не произойдёт.\n    - При выборе пресета на экране появятся все панели из сохранения.\n    - Пресеты необходимы для быстрого добавления панелей с готовыми настройками и располажением. Это позволяет не настраивать их при частом использовании. Вы можете удалять и изменять пресеты через настройки приложения. \n\n- **Показать все активные панели** – отобразятся все панели, которые сейчас активны (добавлены на экран).\n\n- **Спрятать все активные панели** – скрывает все панели на экране. Нажатие кнопки не удаляет добавленые панели.\n\n- **Убрать/Отобразить элементы управления на панелях** – убирает/отображает значки закрытия и настроек на всех панелях на экране.\n\n- **Сохранить текущее расположение панелей**\n    - При наведении доступны два варианта:\n        - **Быстрое сохранение** – мгновенно сохраняет текущие открытые панели в пресет. В качестве названия пресета будет установлено текущее дата и время.\n        - **Сохранить по названию** – открывается окно для ввода имени пресета.\n    - Ограничения:\n        - Без PRO подписки можно сохранить до **2 пресетов**.\n        - С PRO подпиской – пресеты можно сохранять в **неограниченном** колличестве.\n\n- **Переместить все панели на экран**\n    - При наведении появится список доступных экранов.\n    - При выборе экрана все панели переместятся на него\n    - Если выбранный экран меньше по размеру, чем тот на котором были установлены панели, то панели будут сдвинуты.\n\n- **Закрыть все панели** – закрывает все панели без сохранения их настроек и позиций.\n---\n\n## **3. Быстрое управление панелями**\n\n- **Добавить статичную панель**\n    - При наведении можно выбрать: **Чёрная, Стеклянная, Затемнённая, Цветная**.\n    - Панель появляется в центре активного экрана.\n\n- **Добавить динамическую панель**\n    - Доступные типы: **Текстовая, с картинкой, с видео, с веб-страницей, с GIF**.\n    - Панель появляется в центре активного экрана.\n\n- Ограничения:\n    - Без PRO подписки – одновременно можно добавить максимум **6 панелей**, из них только **1 может быть динамической**. При превышении лимита  появляется окно с предложением оформить подписку.\n    - С PRO подпиской – **без ограничений**.\n---\n\n## **4. Панели и их настройки**\n\n- Каждая панель имеет:\n    - Кнопку закрытия (X).\n    - Кнопку настроек (⚙).\n\n- При нажатии на ⚙ открывается окно параметров панели.\n    - Здесь можно изменить настройки панели.\n    - Нажатие на кнопку **Сохранить** применяет изменения.\n    - Окно настроек всегда находится ниже основных окон.\n---\n\n## 5. Типы панелей\n\n- **Черная панель**:\n    - Простая панель черного цвета, полностью перекрывающая собой все объекты находящиеся под ней.\n    - В настройках можно задать радиус скругления углов панели.\n\n- **Стеклянная панель**:\n    - Простая панель без цвета с эффектом мутного стекла, перекрывающая собой все объекты находящиеся под ней.\n    - Сохраняет основные цвета объектов расположенных под ней, однако не дает распознать их содержимое.\n    - В настройках  можно задать радиус скругления углов панели.\n\n- **Затемненая панель**:\n    - Простая панель с выбором цвета и прозрачностью, не перекрывает полностью объекты находящиеся под ней,\n    - Может использоваться для того чтобы перекрыть объекты не нуждающиеся в акценте.\n    - В настройках можно задать радиус скругления углов, прозрачность и цвет панели.\n\n- **Цветная панель**:\n    - Простая панель с выбором цвета, перекрывающая собой все объекты находящиеся под ней.\n    - В настройках можно задать радиус скругления углов и цвет панели.\n\n- **Панель с текстом**:\n    - Динамическая панель с выбором цвета и пользовательским текстом, перекрывающая собой все объекты находящиеся под ней.\n    - В настройках можно задать радиус скругления углов и цвет панели.\n    - В настройках можно внести пользовательский текст, выбрать необходимый шрифт, цвет и размер текста.\n    - Колличество отображаемого текста зависит от его объема и размера панели.\n\n- **Панель с картинкой**:\n    - Динамическая панель с пользовательским изображением, перекрывающая содержимым изображения все объекты находящиеся под ней.\n    - В настройках можно задать радиус скругления углов панели.\n    - В настройках можно выбрать изображение, которое будет отображаться в панели (необходим доступ к файлам).\n    - Доступные типы файлов: .png, .jpeg, .heic, .heif, .livePhoto, .webP, .tiff, .bmp, .svg, .rawImage, .image.\n    - Изображение не подстраивается под пропорции панели, поэтому необходимо самостоятельно растянуть панель для того чтобы все изображение могло поместиться в панели без обрезки.\n\n- **Панель с видео**:\n    - Динамическая панель с пользовательским видео, перекрывающая все объекты находящиеся под ней.\n    - В настройках можно задать радиус скругления углов панели.\n    - В настройках можно выбрать видео, которое будет отображаться в панели (необходим доступ к файлам).\n    - Доступные типы файлов: .quickTimeMovie, .mpeg, .mpeg2Video, .mpeg2TransportStream, .mpeg4Movie, .appleProtectedMPEG4Video, .avi, .audiovisualContent, .movie, .video.\n    - В настройках можно вставить ссылку на видео, которое будет отображаться в панели (ссылка обязательно должна вести на файл с видео).\n    - Доступные типы файлов через загрузку по ссылке: .mp4, webm, ogg.\n    - Видео не подстраивается под пропорции панели, поэтому необходимо самостоятельно растянуть панель для того чтобы весь контент мог поместиться в панели без обрезки и черных полос.\n\n- **Панель с WEB-страницей**:\n    - Динамическая панель с пользовательской WEB-страницей, перекрывающая все объекты находящиеся под ней.\n    - В настройках можно задать радиус скругления углов панели.\n    - В настройках можно вставить ссылку на WEB-страницу, которая будет отображаться в панели.\n    - C WEB-страницей не получится взаимодействовать из панели, поэтому заранее подготовьте контент который хотите разместить в панели.\n\n- **Панель с GIF**:\n    - Динамическая панель с пользовательским GIF-изображением, перекрывающая все объекты находящиеся под ней.\n    - В настройках можно задать радиус скругления углов панели.\n    - В настройках можно выбрать GIF-изображение, которое будет отображаться в панели (необходим доступ к файлам).\n___\n\n## **6. Дополнительные функции меню**\n\n- **Приобрести Pro подписку** – открывает окно оформления подписки.\n- **Настройки** – открывает окно настроек приложения.\n- **Инструкции** – открывает справку (ВЫ НАХОДИТЕСЬ ЗДЕСЬ).\n- **Сообщить об ошибке** – открывает Email для связи с разработчиком.\n- **Выход** – полностью закрывает приложение.\n---\n\n## **7. Настройки приложения**\nВ настройках есть четыре секции:\n1. **Основное**\n- Чекбокс «Открывать при запуске системы». Устанавливает настройку открытия приложение при входе в систему.\n- Чекбокс «Показывать иконку в Dock». Скрывает или отображает иконку в Dock. Иконка не является необходимой для использования приложения.\n\n2. **Сохранённые пресеты**\n- Если у вас нет сохраненных пресетов, то в окне будет указано сообщение об этом.\n- Если у вас есть сохраненные пресеты, то в окне в левой колонке будут отображаться названия всех сохраненных пресетов \n- При клике на название пресета открывается дополнительная колонка с список панелей этого пресета.\n- По умолчанию при выборе пресета в правой части окна отображается первая панель и ее текущий вид.\n- Для выбора другой сохраненной в пресете панели, ее необходимо выбрать в списке во втором столбце.\n- У каждой панели есть кнопка «Настройки панели», которая открывает окно позволяюще внести изменения в настройки панели. Подробнее о настройках панелей можно узнать в 5 разделе.\n- При нажатии правой кнопкой мыши по названию пресета или панеле появляется кнопка «Удалить», нажав которую можно полностью удалить пресет или отдельную панель из пресета\n\n3. **Сочетания клавиш**\n- Можно настроить горячие клавиши для всех основных функций.\n- По умолчанию сочетания клавишь не заданы, вы можете самостоятельно задать необходимые.\n\n4. **О программе**\n- Указана основная информация о приложении.\n- Присутствует кнопка перехода к оформлению PRO подписки. \n- Если у вас оформлена PRO подписка, то кнопка отображаться не будет, вместо нее будет указана дата и время окончания оформленной подписки.\n- Кнопки «Сообщить об ошибке» и «Запросить новые функции» (открывают Email для связи с разработчиком)."
+          }
+        }
+      }
+    },
+    "Instructions_window_title" : {
+      "comment" : "Инструкции",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anleitung für die Benutzer der App ScreenVeil"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "User Guide for the ScreenVeil App"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instrucciones para los usuarios de la aplicación ScreenVeil"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instructions pour les utilisateurs de l’application ScreenVeil"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Инструкция для пользователей приложения ScreenVeil"
+          }
+        }
+      }
+    },
+    "Invalid_web_URL" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geben Sie eine gültige HTTP- oder HTTPS-Adresse ein."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a valid HTTP or HTTPS URL."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introduce una URL HTTP o HTTPS válida."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisissez une URL HTTP ou HTTPS valide."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите корректную ссылку HTTP или HTTPS."
+          }
+        }
+      }
+    },
+    "Launch" : {
+      "comment" : "Запуск",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launch"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lanzamiento"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lancement"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запуск"
+          }
+        }
+      }
+    },
+    "Launch_at_login" : {
+      "comment" : "Открывать при запуске системы",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beim Anmelden starten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launch at Login"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lanzar al iniciar sesión"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir à l'ouverture de session"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открывать приложение при запуске системы"
+          }
+        }
+      }
+    },
+    "Lock_panels_movement" : {
+      "comment" : "Заблокировать перемещение панелей",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verschieben von Panels sperren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock Panel Movement"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bloquear el movimiento de los paneles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verrouiller le déplacement des panneaux"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заблокировать перемещение панелей"
+          }
+        }
+      }
+    },
+    "Lock_unlock_panels_movement_with_dots" : {
+      "comment" : "Заблокировать/разблокировать перемещение панелей:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verschieben von Panels sperren/entsperren:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lock/Unlock Panel Movement:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bloquear/Desbloquear el movimiento de los paneles:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verrouiller/Déverrouiller le déplacement des panneaux :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заблокировать/разблокировать перемещение панелей:"
+          }
+        }
+      }
+    },
+    "Media_file" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datei"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "File"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fichier"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Файл"
+          }
+        }
+      }
+    },
+    "Media_link" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Link"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enlace"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ссылка"
+          }
+        }
+      }
+    },
+    "Name_error" : {
+      "comment" : "Имя не загружено\nОшибка имени",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name Fehler"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name Error"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error de nombre"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erreur de nom"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ошибка имени"
+          }
+        }
+      }
+    },
+    "Next_screen" : {
+      "comment" : "Переместить все панели на экран...",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Panels zum Bildschirm verschieben..."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move All Panels to Screen..."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mover todos los paneles a la pantalla..."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacer tous les panneaux vers l'écran..."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переместить все панели на экран..."
+          }
+        }
+      }
+    },
+    "next_screen_one" : {
+      "comment" : "Переместить на первый экран:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum ersten Bildschirm verschieben:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move to First Screen:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mover a la primera pantalla:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacer vers le premier écran :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переместить на первый экран:"
+          }
+        }
+      }
+    },
+    "Next_screen_shortucts" : {
+      "comment" : "Перемещение всех панелей на экран",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Panels zum Bildschirm verschieben"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move All Panels to Screen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mover todos los paneles a la pantalla"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacement de tous les panneaux vers l'écran"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перемещение всех панелей на экран"
+          }
+        }
+      }
+    },
+    "next_screen_three" : {
+      "comment" : "Переместить на третий экран:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum dritten Bildschirm verschieben:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move to Third Screen:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mover a la tercera pantalla:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacer vers le troisième écran :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переместить на третий экран:"
+          }
+        }
+      }
+    },
+    "next_screen_two" : {
+      "comment" : "Переместить на второй экран:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zum zweiten Bildschirm verschieben:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move to Second Screen:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mover a la segunda pantalla:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplacer vers le deuxième écran :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переместить на второй экран:"
+          }
+        }
+      }
+    },
+    "No_preset" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Vorlage"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No preset"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin preajuste"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun préréglage"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без пресета"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "comment" : "The label of a button that dismisses an alert.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Opacity_of_blur" : {
+      "comment" : "Прозрачность тонировки:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unschärfe Deckkraft:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blur Opacity:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opacidad del desenfoque:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opacité du flou :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прозрачность тонировки:"
+          }
+        }
+      }
+    },
+    "Open_first_preset" : {
+      "comment" : "Открыть первый пресет:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erstes Preset öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open First Preset:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir primer preset:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir le premier préréglage :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть первый пресет:"
+          }
+        }
+      }
+    },
+    "Open_preset_shortucts" : {
+      "comment" : "Открыть настроенный пресет",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konfiguriertes Preset öffnen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Configured Preset"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir preset configurado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir le préréglage configuré"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть настроенный пресет"
+          }
+        }
+      }
+    },
+    "Open_second_preset" : {
+      "comment" : "Открыть второй пресет:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zweites Preset öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Second Preset:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir segundo preset:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir le deuxième préréglage :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть второй пресет:"
+          }
+        }
+      }
+    },
+    "Open_third_preset" : {
+      "comment" : "Открыть третий пресет:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drittes Preset öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Third Preset:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir tercer preset:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir le troisième préréglage :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть третий пресет:"
+          }
+        }
+      }
+    },
+    "Operation_in_progress" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein anderer Vorgang läuft noch. Versuchen Sie es danach erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Another operation is in progress. Retry when it finishes."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hay otra operación en curso. Reinténtalo cuando termine."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une autre opération est en cours. Réessayez après sa fin."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Другая операция ещё выполняется. Повторите после её завершения."
+          }
+        }
+      }
+    },
+    "Panel_color" : {
+      "comment" : "Цвет блока",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel Farbe"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel Color"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color del panel"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur du panneau"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цвет блока"
+          }
+        }
+      }
+    },
+    "Panel_deleted" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dieses Panel wurde gelöscht. Schließen Sie den Editor."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This panel was deleted. Close its editor."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este panel se ha eliminado. Cierra su editor."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce panneau a été supprimé. Fermez son éditeur."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эта панель удалена. Закройте её редактор."
+          }
+        }
+      }
+    },
+    "Panel_level" : {
+      "comment" : "Уровень панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panelebene"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel level"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nivel del panel"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niveau du panneau"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уровень панели"
+          }
+        }
+      }
+    },
+    "Panel_level_floating" : {
+      "comment" : "Панель поверх окон",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über Fenstern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Above windows"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encima de las ventanas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Au-dessus des fenêtres"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поверх окон"
+          }
+        }
+      }
+    },
+    "Panel_level_main_menu" : {
+      "comment" : "Уровень главного меню",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menüebene"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu level"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nivel del menú"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niveau du menu"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уровень меню"
+          }
+        }
+      }
+    },
+    "Panel_level_modal_panel" : {
+      "comment" : "Уровень диалогового окна",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dialogebene"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dialog level"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nivel de diálogo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niveau de dialogue"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уровень диалога"
+          }
+        }
+      }
+    },
+    "Panel_level_normal" : {
+      "comment" : "Обычный уровень панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estándar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обычный"
+          }
+        }
+      }
+    },
+    "Panel_level_screen_saver" : {
+      "comment" : "Панель поверх всего",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über allem"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Above everything"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Por encima de todo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Au-dessus de tout"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поверх всего"
+          }
+        }
+      }
+    },
+    "Panel_level_status_bar" : {
+      "comment" : "Уровень строки меню",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menüleiste"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menu bar level"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nivel de la barra de menús"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niveau de la barre des menus"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уровень строки меню"
+          }
+        }
+      }
+    },
+    "Panel_management" : {
+      "comment" : "Управление панелями",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel Verwaltung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel Management"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestión de paneles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestion des panneaux"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Управление панелями"
+          }
+        }
+      }
+    },
+    "Panel_setting_Window_title" : {
+      "comment" : "Настройки панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel Einstellungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel Settings"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración del panel"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paramètres du panneau"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройки панели"
+          }
+        }
+      }
+    },
+    "Panel_settings" : {
+      "comment" : "Настройки панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel Einstellungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel Settings"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración del panel"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paramètres du panneau"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройки панели"
+          }
+        }
+      }
+    },
+    "Paywall_annual" : {
+      "comment" : "Годовой",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jährlich"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annual"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anual"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuel"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Годовой"
+          }
+        }
+      }
+    },
+    "Paywall_best_value" : {
+      "comment" : "Лучший выбор",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beste Wahl"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best value"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mejor opción"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meilleure offre"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лучший выбор"
+          }
+        }
+      }
+    },
+    "Paywall_billed_annually" : {
+      "comment" : "Списание раз в год",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrechnung einmal pro Jahr"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Billed once per year"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cobro una vez al año"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Facturé une fois par an"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Списание раз в год"
+          }
+        }
+      }
+    },
+    "Paywall_billed_monthly" : {
+      "comment" : "Списание раз в месяц",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrechnung einmal pro Monat"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Billed once per month"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cobro una vez al mes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Facturé une fois par mois"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Списание раз в месяц"
+          }
+        }
+      }
+    },
+    "Paywall_choose_plan" : {
+      "comment" : "Выберите план",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wählen Sie einen Plan"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose your plan"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige tu plan"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez votre formule"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите план"
+          }
+        }
+      }
+    },
+    "Paywall_discount_badge" : {
+      "comment" : "Текст бейджа со скидкой для годового плана",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%lld%% günstiger"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld %% cheaper"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%lld%% más barato"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%lld%% moins cher"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "На %lld%% дешевле"
+          }
+        }
+      }
+    },
+    "Paywall_loading_products" : {
+      "comment" : "Загружаем варианты подписки",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abonnements werden geladen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading subscription plans"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cargando planes de suscripción"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chargement des offres d'abonnement"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Загружаем варианты подписки"
+          }
+        }
+      }
+    },
+    "Paywall_loading_retry" : {
+      "comment" : "Попробуйте открыть окно подписки ещё раз",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen Sie das Abonnementfenster erneut"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try opening the subscription window again"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intenta abrir la ventana de suscripción de nuevo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Essayez de rouvrir la fenêtre d'abonnement"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Попробуйте открыть окно подписки ещё раз"
+          }
+        }
+      }
+    },
+    "Paywall_monthly" : {
+      "comment" : "Месячный",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monatlich"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monthly"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mensual"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mensuel"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Месячный"
+          }
+        }
+      }
+    },
+    "Paywall_per_month_short" : {
+      "comment" : "Короткая подпись /мес",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/Monat"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/mo"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/mes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/mois"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/мес."
+          }
+        }
+      }
+    },
+    "Paywall_per_year_short" : {
+      "comment" : "Короткая подпись /год",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/Jahr"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/yr"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/año"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/an"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/год"
+          }
+        }
+      }
+    },
+    "Paywall_privacy_policy" : {
+      "comment" : "Политика конфиденциальности",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenschutz"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy Policy"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Política de privacidad"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Politique de confidentialité"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Политика конфиденциальности"
+          }
+        }
+      }
+    },
+    "Paywall_restore_purchases" : {
+      "comment" : "Восстановить покупки",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Käufe wiederherstellen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore Purchases"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaurar compras"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaurer les achats"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Восстановить покупки"
+          }
+        }
+      }
+    },
+    "Paywall_terms_of_use" : {
+      "comment" : "Условия использования",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nutzungsbedingungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terms of Use"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Términos de uso"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conditions d'utilisation"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Условия использования"
+          }
+        }
+      }
+    },
+    "Preset_conflict" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Vorlage ist bereits vorhanden. Speichern Sie erneut."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This preset already exists. Retry saving with a new preset number."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Este ajuste ya existe. Vuelve a guardarlo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce préréglage existe déjà. Réessayez."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Этот пресет уже существует. Повторите сохранение."
+          }
+        }
+      }
+    },
+    "Preset_for_shortcut" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorlage für Kurzbefehl"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preset for shortcut"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preajuste del atajo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Préréglage du raccourci"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пресет для сочетания клавиш"
+          }
+        }
+      }
+    },
+    "Preset_invalid" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geben Sie einen Namen ein und fügen Sie mindestens ein Panel hinzu."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a preset name and add at least one panel."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introduce un nombre y añade al menos un panel."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisissez un nom et ajoutez au moins un panneau."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите название пресета и добавьте хотя бы одну панель."
+          }
+        }
+      }
+    },
+    "Preset_numbers_exhausted" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für eine neue Vorlage konnte keine Nummer vergeben werden. Wenden Sie sich an den Support."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A new preset number could not be allocated. Contact support."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo asignar un número al nuevo preajuste. Contacta con soporte."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’attribuer un numéro au nouveau préréglage. Contactez l’assistance."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось выделить номер нового пресета. Обратитесь в поддержку."
+          }
+        }
+      }
+    },
+    "Presets_empty" : {
+      "comment" : "У вас нет сохраненных пресетов",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sie haben keine gespeicherten Presets"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You have no saved presets"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No tienes presets guardados"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vous n'avez pas de préréglages enregistrés"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "У вас нет сохраненных пресетов"
+          }
+        }
+      }
+    },
+    "Presets_preserved" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihre gespeicherten Daten wurden nicht gelöscht. Versuchen Sie es erneut oder kontaktieren Sie den Support."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your saved data has not been deleted. Retry or contact support."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se han eliminado tus datos. Reinténtalo o contacta con soporte."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos données n’ont pas été supprimées. Réessayez ou contactez l’assistance."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранённые данные не удалены. Повторите попытку или обратитесь в поддержку."
+          }
+        }
+      }
+    },
+    "Presets_unavailable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeicherte Vorlagen konnten nicht geöffnet werden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not open saved presets"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudieron abrir los ajustes guardados"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’ouvrir les préréglages enregistrés"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось открыть сохранённые пресеты"
+          }
+        }
+      }
+    },
+    "Pro_sub_ends_at" : {
+      "comment" : "PRO подписка закончится:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO Abonnement endet am:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO Subscription Ends At:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La suscripción PRO termina el:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abonnement PRO se termine le :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO подписка закончится:"
+          }
+        }
+      }
+    },
+    "Pro_Subscription" : {
+      "comment" : "Pro подписка",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO Abonnement"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro Subscription"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suscripción Pro"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abonnement Pro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO подписка"
+          }
+        }
+      }
+    },
+    "Purchase_pending" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Kauf wartet auf Genehmigung. Der Zugriff wird automatisch aktualisiert."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Purchase is awaiting approval. Access will update automatically."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La compra está pendiente de aprobación. El acceso se actualizará automáticamente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’achat attend une approbation. L’accès sera mis à jour automatiquement."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Покупка ожидает подтверждения. Доступ обновится автоматически."
+          }
+        }
+      }
+    },
+    "reason_to_by_checked_0" : {
+      "comment" : "✅ ∞ количество панелей любых типов",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Unendliche Anzahl von Panels aller Art"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Infinite number of panels of any type"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Número infinito de paneles de cualquier tipo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Nombre infini de panneaux de tout type"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ ∞ количество панелей любых типов"
+          }
+        }
+      }
+    },
+    "reason_to_by_checked_1" : {
+      "comment" : "✅ ∞ количество динамических панелей",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Unendliche Anzahl von dynamischen Panels"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Infinite number of dynamic panels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Número infinito de paneles dinámicos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Nombre infini de panneaux dynamiques"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ ∞ количество динамических панелей"
+          }
+        }
+      }
+    },
+    "reason_to_by_checked_2" : {
+      "comment" : "✅ ∞ количество сохраненных пресетов",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Unendliche Anzahl von gespeicherten Presets"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Infinite number of saved presets"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Número infinito de presets guardados"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ Nombre infini de préréglages enregistrés"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "✅ ∞ количество сохраненных пресетов"
+          }
+        }
+      }
+    },
+    "Report_a_bug" : {
+      "comment" : "Сообщить об ошибке",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehler melden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report a Bug"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reportar un error"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signaler un bug"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сообщить об ошибке"
+          }
+        }
+      }
+    },
+    "Report_Bug" : {
+      "comment" : "Сообщить об ошибке",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehler melden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report Bug"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reportar error"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signaler un bug"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сообщить об ошибке"
+          }
+        }
+      }
+    },
+    "Retry" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut versuchen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retry"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reintentar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réessayer"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторить"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "comment" : "Сохранить",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить"
+          }
+        }
+      }
+    },
+    "Save_by_name" : {
+      "comment" : "Сохранить по названию",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Namen speichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save by Name"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar por nombre"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer par nom"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить по названию"
+          }
+        }
+      }
+    },
+    "Save_by_name_with_dots" : {
+      "comment" : "Сохранение панелей по названию:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panels nach Namen speichern:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save Panels by Name:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar paneles por nombre:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrement des panneaux par nom :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранение панелей по названию:"
+          }
+        }
+      }
+    },
+    "Save_panels_positions" : {
+      "comment" : "Сохранить текущее располажение панелей",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel-Positionen speichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save Panels Positions"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar la disposición actual de los paneles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer la disposition actuelle des panneaux"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить текущее располажение панелей"
+          }
+        }
+      }
+    },
+    "Save_preset_by_name_textfield" : {
+      "comment" : "Введите название пресета",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preset-Namen eingeben"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter Preset Name"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introducir nombre del preset"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entrez le nom du préréglage"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите название пресета"
+          }
+        }
+      }
+    },
+    "Save_preset_by_name_title" : {
+      "comment" : "Сохранить пресет по названию",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preset nach Namen speichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save Preset by Name"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar preset por nombre"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer le préréglage par nom"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить пресет по названию"
+          }
+        }
+      }
+    },
+    "Save_preset_window_title" : {
+      "comment" : "Сохранить пресет",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preset speichern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save Preset"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guardar preset"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer le préréglage"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить пресет"
+          }
+        }
+      }
+    },
+    "Saved_presets" : {
+      "comment" : "Сохраненные пресеты",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeicherte Presets"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved Presets"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presets guardados"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Préréglages enregistrés"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохраненные пресеты"
+          }
+        }
+      }
+    },
+    "Select_enter_type" : {
+      "comment" : "Выберите тип ввода",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingabetyp auswählen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select Input Type"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar tipo de entrada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez le type d'entrée"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выберите тип ввода"
+          }
+        }
+      }
+    },
+    "Select_file" : {
+      "comment" : "Выбрать файл",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datei auswählen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select File"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar archivo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner le fichier"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать файл"
+          }
+        }
+      }
+    },
+    "Select_font" : {
+      "comment" : "Выбрать шрифт",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schriftart auswählen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select Font"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar fuente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner la police"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать шрифт"
+          }
+        }
+      }
+    },
+    "Select_saved_preset" : {
+      "comment" : "Выбрать сохраненный пресет",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gespeichertes Preset auswählen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select Saved Preset"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar preset guardado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner le préréglage enregistré"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать сохраненный пресет"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "comment" : "Настройки",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paramètres"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройки"
+          }
+        }
+      }
+    },
+    "Shortcuts" : {
+      "comment" : "Сочетания клавиш",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tastenkombinationen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcuts"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atajos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raccourcis"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сочетания клавиш"
+          }
+        }
+      }
+    },
+    "Show_all_active_panels" : {
+      "comment" : "Показать все активные панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle aktiven Panels anzeigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show All Active Panels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar todos los paneles activos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher tous les panneaux actifs"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать все активные панели"
+          }
+        }
+      }
+    },
+    "Show_all_panels_with_dots" : {
+      "comment" : "Показать все активные панели:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle aktiven Panels anzeigen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show All Active Panels:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar todos los paneles activos:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher tous les panneaux actifs :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать все активные панели:"
+          }
+        }
+      }
+    },
+    "Show_dock_Icon" : {
+      "comment" : "Показывать иконку в dock",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dock-Symbol anzeigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Dock Icon"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar icono en el dock"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher l'icône dans le dock"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывать иконку в dock"
+          }
+        }
+      }
+    },
+    "show_ui_on_panels" : {
+      "comment" : "Демонстрация элементов управления на панелях",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UI auf Panels anzeigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show UI on Panels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar interfaz de usuario en paneles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher l'interface utilisateur sur les panneaux"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демонстрация элементов управления на панелях"
+          }
+        }
+      }
+    },
+    "Something goes wrong..." : {
+      "comment" : "Что-то пошло не так",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etwas ist schiefgelaufen..."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Something Went Wrong..."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Algo salió mal..."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quelque chose s'est mal passé..."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что-то пошло не так…"
+          }
+        }
+      }
+    },
+    "Static_panels_shortcuts" : {
+      "comment" : "Статичные панели",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statische Panels"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Static Panels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paneles estáticos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneaux statiques"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Статичные панели"
+          }
+        }
+      }
+    },
+    "Text_alignment" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textausrichtung"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text alignment"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alineación del texto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alignement du texte"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выравнивание текста"
+          }
+        }
+      }
+    },
+    "Text_color" : {
+      "comment" : "Цвет текста",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textfarbe"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text Color"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color del texto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur du texte"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цвет текста"
+          }
+        }
+      }
+    },
+    "Text_in_panel" : {
+      "comment" : "Текст внутри панели:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text im Panel:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text in Panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texto en el panel:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texte dans le panneau :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текст внутри панели:"
+          }
+        }
+      }
+    },
+    "Text_panel" : {
+      "comment" : "Панель с текстом",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text Panel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text Panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel de texto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau de texte"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Панель с текстом"
+          }
+        }
+      }
+    },
+    "Text_panel_with_dots" : {
+      "comment" : "Открыть новую панель с текстом:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Text Panel öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a New Text Panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir un nuevo panel de texto:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un nouveau panneau de texte :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть новую панель с текстом:"
+          }
+        }
+      }
+    },
+    "Text_Size" : {
+      "comment" : "Размер текста:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textgröße:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text Size:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaño del texto:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille du texte :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Размер текста:"
+          }
+        }
+      }
+    },
+    "Tips_and_features" : {
+      "comment" : "Фишки и новые функции",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tipps und Funktionen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tips and Features"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consejos y características"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Astuces et fonctionnalités"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фишки и новые функции"
+          }
+        }
+      }
+    },
+    "Unlock_panels_movement" : {
+      "comment" : "Разблокировать перемещение панелей",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verschieben von Panels entsperren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unlock Panel Movement"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desbloquear el movimiento de los paneles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déverrouiller le déplacement des panneaux"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разблокировать перемещение панелей"
+          }
+        }
+      }
+    },
+    "Version" : {
+      "comment" : "Версия:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versión:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версия:"
+          }
+        }
+      }
+    },
+    "Video_not_found" : {
+      "comment" : "Видео не найдено",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video nicht gefunden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video Not Found"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video no encontrado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vidéo introuvable"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Видео не найдено"
+          }
+        }
+      }
+    },
+    "Video_panel" : {
+      "comment" : "Панель с видео",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video Panel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Video Panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel de video"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau vidéo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Панель с видео"
+          }
+        }
+      }
+    },
+    "Video_panel_with_dots" : {
+      "comment" : "Открыть новую панель с видео:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Video Panel öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a New Video Panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir un nuevo panel de video:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un nouveau panneau vidéo :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть новую панель с видео:"
+          }
+        }
+      }
+    },
+    "web_link" : {
+      "comment" : "WEB-ссылка",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WEB-Link"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WEB Link"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enlace WEB"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien WEB"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WEB ссылка"
+          }
+        }
+      }
+    },
+    "Web_panel" : {
+      "comment" : "Панель с веб-страницей",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WEB Panel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Web Panel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panel WEB"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panneau WEB"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Панель с WEB-страницей"
+          }
+        }
+      }
+    },
+    "Web_panel_with_dots" : {
+      "comment" : "Открыть новую панель с веб-страницей:",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues WEB Panel öffnen:"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open a New Web Panel:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir un nuevo panel WEB:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir un nouveau panneau WEB :"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть новую панель с WEB-страницей:"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}
